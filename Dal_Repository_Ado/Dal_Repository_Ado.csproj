@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Dto_Common_Enteties\Dto_Common_Enteties.csproj" />
+    <ProjectReference Include="..\IDal_Repository\IDal_Repository.csproj" />
+  </ItemGroup>
+
+</Project>
